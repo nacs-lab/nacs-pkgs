@@ -1,5 +1,5 @@
 pkgname=libnacs-git
-pkgver=1307.2bd5772
+pkgver=1311.a24bd99
 pkgrel=1
 pkgdesc='Library used for the NaCs control system'
 arch=(x86_64 armv7h aarch64)
