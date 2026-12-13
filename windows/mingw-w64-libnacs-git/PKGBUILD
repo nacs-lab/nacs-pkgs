@@ -3,7 +3,7 @@
 
 pkgbase=mingw-w64-libnacs-git
 pkgname="${MINGW_PACKAGE_PREFIX}-libnacs-git"
-pkgver=1311.a24bd99
+pkgver=1314.7ada026
 pkgrel=1
 pkgdesc='Library used for the NaCs control system'
 provides=("${MINGW_PACKAGE_PREFIX}-libnacs")
